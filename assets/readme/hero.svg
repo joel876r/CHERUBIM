@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+<title id="title">CHERUBIM airfare intelligence</title><desc id="desc">A dark midnight blue research illustration showing an airfare signal moving through collect, trust, index, and explain stages.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#070b18"/><stop offset="1" stop-color="#101a35"/></linearGradient><linearGradient id="line"><stop stop-color="#48d8ff"/><stop offset=".55" stop-color="#8b7cff"/><stop offset="1" stop-color="#54e3bd"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect width="1200" height="420" rx="28" fill="url(#bg)"/><circle cx="1010" cy="64" r="190" fill="#3c60d6" opacity=".12"/><circle cx="168" cy="385" r="220" fill="#13bed4" opacity=".08"/>
+<g fill="none" stroke="#243454" opacity=".6"><path d="M0 90H1200M0 180H1200M0 270H1200M0 360H1200"/><path d="M120 0V420M240 0V420M360 0V420M480 0V420M600 0V420M720 0V420M840 0V420M960 0V420M1080 0V420"/></g>
+<text x="64" y="76" fill="#80ddff" font-family="Arial,sans-serif" font-size="15" letter-spacing="4">TRUST-AWARE AIRFARE INTELLIGENCE</text>
+<text x="60" y="165" fill="#f5f8ff" font-family="Arial,sans-serif" font-size="68" font-weight="700" letter-spacing="2">CHERUBIM</text>
+<text x="64" y="207" fill="#b8c5df" font-family="Arial,sans-serif" font-size="21">COLLECT  →  TRUST  →  INDEX  →  EXPLAIN</text>
+<path d="M78 305 C180 305 180 254 285 254 S390 328 495 328 600 245 705 245 810 304 915 304 1020 255 1120 255" fill="none" stroke="url(#line)" stroke-width="4" filter="url(#glow)"/>
+<g fill="#0d1730" stroke="url(#line)" stroke-width="3"><circle cx="180" cy="285" r="12"/><circle cx="405" cy="298" r="12"/><circle cx="705" cy="245" r="12"/><circle cx="1005" cy="282" r="12"/></g>
+<g fill="#d5e5ff" font-family="Arial,sans-serif" font-size="13" letter-spacing="2"><text x="140" y="355">OBSERVE</text><text x="362" y="355">VALIDATE</text><text x="677" y="355">AGGREGATE</text><text x="974" y="355">INTERPRET</text></g>
+</svg>
